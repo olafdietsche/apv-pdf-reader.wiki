@@ -1,1 +1,1 @@
-Welcome to the apv-pdf-reader wiki!
+I imported the initial wiki pages from the migrated wiki branch.
